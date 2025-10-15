@@ -13,7 +13,7 @@ class Perceptron:
         random = np.random.RandomState(self.random_state)
         
         self.weight = random.normal(loc=0.0, scale=0.01, size=X.shape[1])
-        self.bias = np.float_(0.)
+        self.bias = np.float64(0.)
         self.errors = []
 
         for i in range(self.n_iter):
